@@ -1,0 +1,54 @@
+{
+ "hero": {
+  "title": "File:Baa atoll islands.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "Frédéric Ducarme",
+  "page": "https://commons.wikimedia.org/wiki/File:Baa_atoll_islands.JPG",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "shore": {
+  "title": "File:Park Hyatt Hadahaa Maldives5.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Ben & Gab",
+  "page": "https://commons.wikimedia.org/wiki/File:Park_Hyatt_Hadahaa_Maldives5.jpg",
+  "size": [
+   1920,
+   1280
+  ]
+ },
+ "waste": {
+  "title": "File:Thilafushi the rubbish island Aerial - panoramio.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Ibrahim Asad",
+  "page": "https://commons.wikimedia.org/wiki/File:Thilafushi_the_rubbish_island_Aerial_-_panoramio.jpg",
+  "size": [
+   1920,
+   1272
+  ]
+ },
+ "rasdhoo-street": {
+  "title": "File:Rasdhoo street - panoramio.jpg",
+  "license": "CC BY 3.0",
+  "artist": "georama",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasdhoo_street_-_panoramio.jpg",
+  "date": "2008-04-18",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "rasdhoo-pier": {
+  "title": "File:Rasdhoo pier - panoramio.jpg",
+  "license": "CC BY 3.0",
+  "artist": "georama",
+  "page": "https://commons.wikimedia.org/wiki/File:Rasdhoo_pier_-_panoramio.jpg",
+  "date": "2008-04-18",
+  "size": [
+   1920,
+   1440
+  ]
+ }
+}
